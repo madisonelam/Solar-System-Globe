@@ -13,8 +13,11 @@ This project translates real astronomical orbital data into a working kinematic 
 Project Scope
 
 6 unique parts, individually modeled from scratch — no purchased or library components
+
 12 different modeling tools applied across the part set, including Extrude, Revolve, Shell, Rib, Equation-driven dimensions, Configurations, and Text
+
 3 advanced/mechanical mate types: Gear mate, Screw mate, and Profile Center mate
+
 Full drawing package: multiple orthographic/detail views, balloon callouts, exploded view with explode lines, and a complete Bill of Materials
 
 
